@@ -1,0 +1,5 @@
+auth:
+  basicAuth:
+    enabled: true
+    htpasswd: |
+      admin:$apr1$pho1lvzm$w7uBdhgwrPsD/H206pF7Y1

@@ -1,0 +1,85 @@
+﻿# =============================================================
+# Kasten K10 — .gitignore
+# =============================================================
+
+# ----- Terraform -----
+# Local .terraform directories (downloaded providers & modules)
+**/.terraform/
+.terraform/
+
+# Terraform lock file (commit this if you want reproducible provider versions)
+# .terraform.lock.hcl
+
+# Terraform state files — NEVER commit, contain sensitive data
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+# Terraform variable files with secrets
+*.tfvars
+*.tfvars.json
+!example.tfvars
+!example.tfvars.json
+
+# Terraform plan files
+*.tfplan
+tfplan
+
+# Terraform crash logs
+crash.log
+crash.*.log
+
+# ----- Kasten / K10 -----
+# K10 token files generated during deployment
+token.txt
+k10_val.yaml
+
+# ----- Helm -----
+# Downloaded chart archives
+*.tgz
+
+# ----- Kubernetes -----
+# Local kubeconfig overrides (should not be committed)
+kubeconfig
+*.kubeconfig
+
+# ----- AWS -----
+# AWS credentials and config
+.aws/
+aws_credentials
+
+# ----- Ansible -----
+# Ansible retry files
+*.retry
+
+# ----- OS & Editor Artifacts -----
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon_
+
+# Windows
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+
+# Linux
+*~
+
+# JetBrains IDEs
+.idea/
+*.iml
+*.iws
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Vim
+*.swp
+*.swo
+
+# ----- Logs -----
+*.log
+crash.log
